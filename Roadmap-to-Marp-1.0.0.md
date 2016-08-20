@@ -1,5 +1,3 @@
-# Roadmap of Marp 1.0.0
-
 ## TL;DR
 
 For meeting user demands, I'm going to try below in order.
