@@ -7,6 +7,10 @@ For meeting user demands, I'm going to try below in order.
 3. Componentize preview (rendering slide) by Polymer
 4. Implement [Presentation mode](https://github.com/yhatt/marp/issues/13)
 
+I wanna split product scopes more clearly.
+
+![Roadmap to Marp 1.0.0](https://cloud.githubusercontent.com/assets/3993388/18153790/b2d85b4a-703a-11e6-92d5-95d2037de3cb.png)
+
 ---
 
 First, I must thank to many feedback from Marp user!
