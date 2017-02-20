@@ -2,7 +2,7 @@ Welcome to Marp wiki page!
 
 # NOTICE!
 
-**_Marp 0.0.x has already dropped maintenance._** I . Currently *I'm rewriting Marp* with using much better technologies:
+**_Marp 0.0.x has already dropped maintenance._** Currently *I'm rewriting Marp* with using much better technologies:
 
 - Written by ES2015
 - The modularization to avoid scope creep.
